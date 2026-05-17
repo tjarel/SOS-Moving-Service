@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>SOS Moving LLC</title>
+		<script
+			src="https://code.jquery.com/jquery-3.6.3.min.js"
+			integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU="
+			crossorigin="anonymous"></script>
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+			integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+			crossorigin="anonymous" />
+		<script src="https://use.fontawesome.com/releases/v5.0.8/js/all.js"></script>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<!--Navigation-->
+		<nav class="navbar navbar-expand-md navbar-light bg-light sticky-top">
+			<div class="container-fluid">
+				<a class="navbar-brand ms-3" href="">
+					<img src="SOS Moving Logo.png" alt="Logo" width="140" height="80" />
+				</a>
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#navbarSupportedContent"
+					aria-controls="navbarSupportedContent"
+					aria-expanded="false"
+					aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbarSupportedContent">
+					<ul class="navbar-nav mx-auto">
+						<li class="nav-item active px-5">
+							<a class="nav-link" href="#home">HOME</a>
+						</li>
+						<li class="nav-item px-5">
+							<a class="nav-link" href="#services">SERVICES</a>
+						</li>
+						<li class="nav-item px-5">
+							<a class="nav-link" href="#areas">AREAS</a>
+						</li>
+						<li class="nav-item px-5">
+							<a class="nav-link" href="#testimonials">TESTIMONIALS</a>
+						</li>
+						<li class="nav-item px-5">
+							<a class="nav-link" href="#faq">FAQ</a>
+						</li>
+						<li class="nav-item px-5">
+							<a class="nav-link" href="#quote">QUOTE</a>
+						</li>
+						<li class="nav-item px-5">
+							<a class="nav-link" href="#connect">SOCIALS</a>
+						</li>
+						<div class="position-relative px-5">
+							<a class="btn btn-danger" href="tel:+16034092010">
+								Call 1-603-409-2010
+							</a>
+						</div>
+					</ul>
+				</div>
+			</div>
+		</nav>
+		<!--Banner-->
+		<div class="banner-section" id="home">
+			<img src="SOS Moving Banner_2.png" class="banner-img" alt="Banner" />
+
+			<div class="banner-caption">
+				<h1 class="display-1">SOS Moving</h1>
+				<h3>Serving New England Everyday</h3>
+
+				<button type="button" class="quote-btn1 btn btn-danger btn-lg">
+					Get a Quote!
+				</button>
+			</div>
+		</div>
+		<!--Modal-->
+		<div class="modal" id="form-modal">
+			<div class="modal-content">
+				<span class="close-btn">&times;</span>
+				<div class="modal-content-left">
+					<img id="modal-img" src="WomanBox.jpeg" alt="" />
+				</div>
+				<div class="modal-content-right">
+					<form class="modal-form" id="form">
+						<h1>
+							Get started with us today! Book your move date by filling out the
+							information below.
+						</h1>
+						<div class="form-validation">
+							<input
+								type="text"
+								class="modal-input"
+								id="name"
+								name="name"
+								placeholder="Enter your full name" />
+							<p>Error Message</p>
+						</div>
+						<div class="form-validation">
+							<input
+								type="email"
+								class="modal-input"
+								id="email"
+								name="email"
+								placeholder="Enter your email address" />
+							<p>Error Message</p>
+						</div>
+						<div class="form-validation">
+							<input
+								type="phone"
+								class="modal-input"
+								id="phone"
+								name="phone"
+								placeholder="Enter your phone number" />
+							<p>Error Message</p>
+						</div>
+						<div class="form-validation">
+							<input
+								type="zipcode"
+								class="modal-input"
+								id="fromZip"
+								name="fromZip"
+								placeholder="From Zipcode" />
+							<p>Error Message</p>
+						</div>
+						<div class="form-validation">
+							<input
+								type="zipcode"
+								class="modal-input"
+								id="toZip"
+								name="toZip"
+								placeholder="To Zipcode" />
+							<p>Error Message</p>
+						</div>
+						<div class="form-validation">
+							<input
+								type="bedrooms"
+								class="modal-input"
+								id="bedrooms"
+								name="bedrooms"
+								placeholder="Number of Bedrooms" />
+							<p>Error Message</p>
+						</div>
+						<div class="form-validation">
+							<input
+								type="date"
+								class="modal-input"
+								id="moveDate"
+								name="moveDate"
+								placeholder="Move-In Date" />
+							<p>Error Message</p>
+						</div>
+						<br />
+						<div class="checkbox-container">
+							<input type="checkbox" id="checkbox1" name="checkbox1" />
+							<label for="checkbox1">Would you like to sign up for our email promotions?</label>
+						</div>
+						<br />
+						<input type="submit" class="modal-input-btn" value="Submit Form" />
+						<span class="modal-input-login"
+							>Need help planning your move? Call
+							<a href="tel:#1 603 409 2010">603-409-2010</a></span
+						>
+					</form>
+				</div>
+			</div>
+		</div>
+		<!--Services-->
+		<div class="container-fluid padding" id="services">
+			<div class="row welcome text-center">
+				<div class="col-12">
+					<h1 class="display-2">SERVICES</h1>
+				</div>
+				<hr />
+			</div>
+		</div>
+		<div class="row services-row">
+			<div class="col-xl-2 col-lg-4 col-md-6 col-sm-12">
+				<div class="service-card">
+					<img src="Residential Moving.png" alt="Residential Moving" />
+					<div class="service-card-body">
+						<h4>Residential Moving</h4>
+						<p>Local moving services for apartments, homes and families with reliable movers who handle your belongings with care.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-xl-2 col-lg-4 col-md-6 col-sm-12">
+				<div class="service-card">
+					<img src="Commercial Moving.png" alt="Commercial Moving" />
+					<div class="service-card-body">
+						<h4>Commercial Moving</h4>
+						<p>Office and business moving services designed to help reduce downtime and keep your company moving forward.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-xl-2 col-lg-4 col-md-6 col-sm-12">
+				<div class="service-card">
+					<img src="Long Distance Moving.png" alt="Long Distance Moving" />
+					<div class="service-card-body">
+						<h4>Long Distance Moving</h4>
+						<p>Long distance moving services across New England with careful planning and reliable service.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-xl-2 col-lg-4 col-md-6 col-sm-12">
+				<div class="service-card">
+					<img src="Small Moves.png" alt="Small Moves" />
+					<div class="service-card-body">
+						<h4>Small Moves</h4>
+						<p>Simple and efficient moving help for small apartments, single rooms, and lighter moving jobs.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-xl-2 col-lg-4 col-md-6 col-sm-12">
+				<div class="service-card">
+					<img src="White Glove Moving.png" alt="White Glove Moving" />
+					<div class="service-card-body">
+						<h4>White Glove Moving</h4>
+						<p>Extra care for furniture, fragile items, and belongings that require a higher level of service.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-xl-2 col-lg-4 col-md-6 col-sm-12">
+				<div class="service-card">
+					<img src="Last Minute Moving.png" alt="Last Minute Moving" />
+					<div class="service-card-body">
+						<h4>Last Minute Moving</h4>
+						<p>Quick moving support when plans change fast and you need dependable help right away.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Additional Services -->
+		<div class="additional-services-section">
+			<h1>Additional Services</h1>
+
+			<div class="additional-services-row">
+				<div class="additional-service-card">
+					<h3>Crating Services <span>Popular</span></h3>
+					<p>
+						Custom crating for delicate, fragile, or high-value items to keep them protected during your move.
+					</p>
+				</div>
+
+				<div class="additional-service-card">
+					<h3>Furniture Assembly <span>Popular</span></h3>
+					<p>
+						Disassembly and reassembly help for beds, tables, desks, and other furniture pieces.
+					</p>
+				</div>
+
+				<div class="additional-service-card">
+					<h3>Furniture Disposal <span>Popular</span></h3>
+					<p>
+						Removal and disposal of unwanted furniture so you do not have to handle the heavy lifting.
+					</p>
+				</div>
+
+				<div class="additional-service-card">
+					<h3>COI Assistance <span>Popular</span></h3>
+					<p>
+						Certificate of Insurance support for buildings that require COI documentation before your move.
+					</p>
+				</div>
+			</div>
+		</div>
+		<!-- Areas We Serve -->
+		<div class="areas-section" id="areas">
+			<h1 class="display-2">Areas We Serve</h1>
+
+			<!-- New England -->
+			<div class="area-banner area-ne">
+				<h2>New England</h2>
+			</div>
+
+			<div class="area-tags">
+				<span>Massachusetts</span>
+				<span>New Hampshire</span>
+				<span>Maine</span>
+				<span>Vermont</span>
+				<span>Rhode Island</span>
+				<span>Connecticut</span>
+				<span>New York</span>
+			</div>
+
+			<hr class="my-4" />
+		</div>
+		<!-- Testimonials -->
+		<div class="testimonials-section" id="testimonials">
+			<h1>Why People Love Us</h1>
+
+			<div class="testimonials-grid">
+				<div class="testimonial-card">
+					<div class="stars">★★★★★</div>
+					<p>
+						Excellent company. Guys were very hard workers. Pleasant. Showed up on time. Worked hard to make sure my items were packed safely. I would recommend and use again.
+					</p>
+					<h4>John F. | Keene, NH</h4>
+				</div>
+
+				<div class="testimonial-card">
+					<div class="stars">★★★★★</div>
+					<p>
+						Richard was awesome! He was a true professional and knew what he was doing! We were extremely impressed. Expertly took care of our furniture including wrapping and 
+						disassembling when needed (obvious he has done this a lot). All belongings handled with care and very patient with us. Packed our UHaul like a pro and made short work 
+						of it and gave us some great advice as well. Highly, highly recommended. Made a daunting project easy and we were overwhelmingly satisfied with every aspect of the job. 
+						If this sounds like an over the top review it’s not. He deserves it.
+					</p>
+					<h4>Paul H. | Millersville, MD</h4>
+				</div>
+				<!--Extra Testimonials 
+				
+				<div class="testimonial-card">
+					<div class="stars">★★★★★</div>
+					<p>
+						I usually try to do things myself, but after a bad experience last time, I decided to hire movers. SOS Moving exceeded my expectations.
+					</p>
+					<h4>Sarah K.</h4>
+				</div>
+
+				<div class="testimonial-card">
+					<div class="stars">★★★★★</div>
+					<p>
+						Shout out to SOS Moving for making my move so easy. They took care of everything from packing to unloading, and they were super nice about it.
+					</p>
+					<h4>Kevin L.</h4>
+				</div>
+
+				<div class="testimonial-card">
+					<div class="stars">★★★★★</div>
+					<p>
+						These guys are the real deal. Moved me out of my apartment and into a new place in no time. Very professional and down-to-earth.
+					</p>
+					<h4>Mia W.</h4>
+				</div>
+
+				<div class="testimonial-card">
+					<div class="stars">★★★★★</div>
+					<p>
+						SOS Moving saved me so much time and stress. They showed up on time, packed everything up, and delivered it all in perfect condition.
+					</p>
+					<h4>Ryan S.</h4>
+				</div>
+				
+				-->
+			</div>
+		</div>
+		<!--Fixed Background-->
+		<section class="promo-section">
+	<div class="fixed-wrap">
+		<div id="fixed"></div>
+	</div>
+
+	<div class="promo-overlay">
+		<img src="SOS Moving Logo.png" alt="SOS Moving Logo" />
+
+		<div class="promo-text">
+			<h2>We Believe Stress Free Moving Should Be Standard.</h2>
+
+			<p>
+				Our commitment is to provide reliable, professional moving services
+				with care, efficiency, and transparency every step of the way.
+			</p>
+		</div>
+	</div>
+</section>
+		<!-- FAQ Section -->
+		<section class="faq-section" id="faq">
+			<h1>Frequently Asked Questions</h1>
+			<p class="faq-subtitle">
+				Moving can be full of uncertainties, but we are here to clear them up.
+			</p>
+
+			<div class="faq-container">
+				<div class="faq-item">
+					<button class="faq-question">
+						How far in advance should I book my move?
+						<span>+</span>
+					</button>
+					<div class="faq-answer">
+						<p>
+							We recommend booking your move at least 2–3 weeks in advance, especially during peak moving season. However, we also offer last-minute moving services when available.
+						</p>
+					</div>
+				</div>
+
+				<div class="faq-item">
+					<button class="faq-question">
+						What areas do you serve?
+						<span>+</span>
+					</button>
+					<div class="faq-answer">
+						<p>
+							We provide moving services throughout New England, including New Hampshire, Massachusetts, Maine, Vermont, Rhode Island, Connecticut, and surrounding areas.
+						</p>
+					</div>
+				</div>
+
+				<div class="faq-item">
+					<button class="faq-question">
+						How is the cost of my move determined?
+						<span>+</span>
+					</button>
+					<div class="faq-answer">
+						<p>
+							The cost depends on factors such as the size of the move, travel distance, packing needs, number of movers required, and any specialty items that need extra care.
+						</p>
+					</div>
+				</div>
+
+				<div class="faq-item">
+					<button class="faq-question">
+						Do you offer packing services?
+						<span>+</span>
+					</button>
+					<div class="faq-answer">
+						<p>
+							Yes. We offer packing assistance for full homes, apartments, individual rooms, fragile items, and specialty belongings.
+						</p>
+					</div>
+				</div>
+
+				<div class="faq-item">
+					<button class="faq-question">
+						How do I prepare for moving day?
+						<span>+</span>
+					</button>
+					<div class="faq-answer">
+						<p>
+							Finish packing and labeling boxes, set aside important items, clear pathways for movers, and let us know about any fragile or oversized items before moving day.
+						</p>
+					</div>
+				</div>
+
+				<div class="faq-item">
+					<button class="faq-question">
+						Why choose SOS Moving?
+						<span>+</span>
+					</button>
+					<div class="faq-answer">
+						<p>
+							SOS Moving focuses on reliable service, careful handling, clear communication, and a stress-free moving experience from start to finish.
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="faq-contact">
+			<p>Have more questions? Call us to get answers within minutes.</p>
+
+			<a href="tel:18669382110" class="faq-call-btn">
+				Call 1-603-409-2010
+			</a>
+			</div>
+		</section>
+		<!-- Quote Section -->
+		<section class="quote-section" id="quote">
+			<h1>Get a Free Quote</h1>
+
+			<form class="quote-form" id="quote-form">
+				<div class="quote-row">
+					<div class="quote-field">
+						<label for="quoteName">Full Name</label>
+						<input type="text" id="quoteName" name="quoteName" placeholder="Enter Full Name" />
+					</div>
+
+					<div class="quote-field">
+						<label for="quoteEmail">Email</label>
+						<input type="email" id="quoteEmail" name="quoteEmail" placeholder="Enter Email" />
+					</div>
+				</div>
+
+				<div class="quote-row">
+					<div class="quote-field">
+						<label for="quotePhone">Phone</label>
+						<input type="tel" id="quotePhone" name="quotePhone" placeholder="Enter Phone" />
+					</div>
+
+					<div class="quote-field">
+						<label for="quoteDate">Moving Date</label>
+						<input type="date" id="quoteDate" name="quoteDate" />
+					</div>
+				</div>
+
+				<div class="quote-row">
+					<div class="quote-field">
+						<label for="pickupLocation">Pick Up Location</label>
+						<input type="text" id="pickupLocation" name="pickupLocation" placeholder="Enter Pick Up Address" />
+					</div>
+
+					<div class="quote-field">
+						<label for="dropoffLocation">Drop Off Location</label>
+						<input type="text" id="dropoffLocation" name="dropoffLocation" placeholder="Enter Drop Off Address" />
+					</div>
+				</div>
+
+				<div class="quote-field full-width">
+					<label for="moveSize">Select Your Move Size</label>
+					<select id="moveSize" name="moveSize">
+						<option value="">Select Your Move Size</option>
+						<option>Studio / Small Room</option>
+						<option>1 Bedroom</option>
+						<option>2 Bedrooms</option>
+						<option>3 Bedrooms</option>
+						<option>4+ Bedrooms</option>
+						<option>Office / Commercial Move</option>
+					</select>
+				</div>
+
+				<div class="quote-field full-width">
+					<label for="referralSource">How Did You Hear About Us?</label>
+					<select id="referralSource" name="referralSource">
+						<option value="">Select one</option>
+						<option>Google</option>
+						<option>Facebook</option>
+						<option>Instagram</option>
+						<option>Referral</option>
+						<option>Business Card</option>
+						<option>Other</option>
+					</select>
+				</div>
+
+				<button type="submit" class="quote-submit-btn">Get a Quote Now!</button>
+
+				<p class="quote-disclaimer">
+					*By submitting this quote request, you consent to receive phone calls or SMS messages from SOS Moving regarding your quote. 
+					Rest assured, we will only send you messages directly related to your move, and your phone number will never be shared or 
+					used for marketing purposes. Standard message and data rates may apply.
+				</p>
+			</form>
+		</section>
+		<!--Connect-->
+		<div class="container-fluid padding connect-section" id="connect">
+			<div class="row text-center padding">
+				<div class="col-12">
+					<h2>Connect</h2>
+				</div>
+				<div class="col-12 social padding">
+					<a href="https://www.facebook.com" title="Link to our Facebook page" target="_blank"><i class="fab fa-facebook"></i
+					></a>
+					<a href="https://www.twitter.com" title="Link to our Twitter page" target="_blank"><i class="fab fa-twitter"></i
+					></a>
+					<a href="https://www.google.com" title="Link to our Google Plus page" target="_blank"><i class="fab fa-google-plus-g"></i
+					></a>
+					<a href="https://www.instagram.com" title="Link to our Instagram page" target="_blank"><i class="fab fa-instagram"></i
+					></a>
+					<a href="https://www.youtube.com" title="Link to our Youtube page" target="_blank"><i class="fab fa-youtube"></i
+					></a>
+				</div>
+			</div>
+		</div>
+		<!-- Footer -->
+		<footer class="site-footer">
+			<div class="footer-container">
+
+				<div class="footer-contact">
+					<a class="footer-call-btn" href="tel:+16034092010">
+						Call: 1-603-409-2010
+					</a>
+
+					<button type="button" class="footer-quote-btn">
+						Get a Quote
+					</button>
+
+					<a
+						class="footer-email-btn"
+						href="mailto:sonsofscottmoving@gmail.com"
+						target="_blank">
+						sonsofscottmoving@gmail.com
+					</a>
+				</div>
+
+				<div class="footer-logo-section">
+					<img src="SOS Footer Logo.png" alt="SOS Footer Logo" class="footer-logo" />
+				</div>
+
+				<div class="footer-hours">
+					<h4>Business Hours</h4>
+
+					<p>Monday – Saturday: 9am – 5pm</p>
+					<p>Sunday: 10am – 4pm</p>
+				</div>
+
+			</div>
+
+			<div class="footer-bottom">
+				<p>&copy; 2026 SOS Moving. All Rights Reserved.</p>
+			</div>
+		</footer>
+		<script type="module" src="modal.js"></script>
+		<script
+			src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+			integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+			crossorigin="anonymous"></script>
+		<script src="faq.js"></script>	
+	</body>
+</html>
